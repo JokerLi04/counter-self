@@ -1,0 +1,51 @@
+<!doctype html>
+
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>计数器</title>
+    <meta name="description" content="" />
+    <!-- 查meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style/iconfont.css" />
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <div class="outline">
+      <h1 id="start_name">计数器</h1>
+      <div id="main_box">
+        <div id="first_column">
+          <button
+            id="function_substract"
+            onclick="substract()"
+            title="减少步长"
+          >
+            -
+          </button>
+          <div class="input">
+            <input id="show_screem" type="text" value="0" />
+            <i
+              id="reset"
+              class="lcp-iconfont lcp-icon-reset reset"
+              onclick="screem_reset()"
+              title="重置计数器"
+            ></i>
+          </div>
+          <button id="function_add" onclick="add()" title="增加步长">+</button>
+        </div>
+        <div id="second_column">
+          <div id="step_box">
+            <label id="step_label" for="step">步长:</label>
+            <input id="step" value="1" />
+            <button id="function_reset" onclick="step_reset()" title="重置步长">
+              重置
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="function.js" async defer></script>
+  </body>
+</html>

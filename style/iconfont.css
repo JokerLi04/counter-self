@@ -1,0 +1,51 @@
+@font-face {
+  font-family: "lcp-iconfont"; /* Project id 5218517 */
+  src: url('font/iconfont.woff2') format('woff2'),
+       url('font/iconfont.woff') format('woff'),
+       url('font/iconfont.ttf') format('truetype');
+}
+
+.lcp-iconfont {
+  font-family: "lcp-iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.lcp-icon-reset:before {
+  content: "\e633";
+}
+
+.lcp-icon-huixingzhen:before {
+  content: "\e656";
+}
+
+.lcp-icon-image:before {
+  content: "\e655";
+}
+
+.lcp-icon-refresh:before {
+  content: "\e675";
+}
+
+.lcp-icon-ic_mic_48px:before {
+  content: "\e8b9";
+}
+
+.lcp-icon-chevron-down:before {
+  content: "\e600";
+}
+
+.lcp-icon-chevron-left:before {
+  content: "\e601";
+}
+
+.lcp-icon-chevron-up:before {
+  content: "\e602";
+}
+
+.lcp-icon-chevron-right:before {
+  content: "\e603";
+}
+
